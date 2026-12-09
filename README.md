@@ -60,3 +60,11 @@ Once Debian 13 boots cleanly and you can log in over SSH:
 | **3. BIOS Setup** | Disable **Watchdog Control** (`Ctrl+F12`) | Stops the hardware timer from rebooting the NAS every 3 minutes. |
 | **4. OS Target** | Install Debian 13 on a separate M.2 NVMe | Keeps factory UGOS untouched on its original drive for easy rollback. |
 | **5. Post-Install** | Reassemble with `mdadm` & mount via UUID | Restores read/write access to your existing EXT4 data without formatting. |
+
+
+# Migrating a UGREEN NAS from UGOS to OpenMediaVault 8 (Best Turnkey NAS Experience)
+
+OpenMediaVault 8 is built specifically for Debian 13 (Trixie) and turns a minimal Debian server into a full-featured NAS appliance
+  ```bash
+wget -O - https://openmediavault.org | sudo bash
+  ```
